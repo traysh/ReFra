@@ -34,7 +34,6 @@ jobs:
       - name: Configure build
         run: |
           chmod +x gradlew
-          echo "OFFLINE=true" >> app.properties
 
       - name: Build APK
         run: |
